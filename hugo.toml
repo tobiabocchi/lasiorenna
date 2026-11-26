@@ -1,9 +1,7 @@
 title = "La Siorén’na"
 baseURL = 'http://lasiorenna.it/'
-languageCode = 'it-IT'
 theme = 'ananke'
 SectionPagesMenu = "main"
-googleAnalytics = "G-DD2J2SJ5ZS"
 enableRobotsTXT = false
 
 defaultContentLanguage = "it"
@@ -11,15 +9,18 @@ defaultContentLanguage = "it"
     [languages.it]
         contentDir = "content/it"
         disabled = false
-        languageCode = 'it-IT'
-        languageName = 'Italian'
+        locale = 'it-IT'
+        label = 'Italian'
         weight = 1
     [languages.en]
         contentDir = 'content/en'
         disabled = false
-        languageCode = 'en-US'
-        languageName = 'English'
+        locale = 'en-US'
+        label = 'English'
         weight = 2
+
+[services.googleAnalytics]
+ID = "G-DD2J2SJ5ZS"
 
 [sitemap]
 changefreq = "monthly"
@@ -37,7 +38,9 @@ background_color_class = "bg-black"
 recent_posts_number = 2
 #mainSections =
 
-[[params.ananke_socials]]
-name = "instagram"
-url = "https://instagram.com/lasiorenna"
+[params.ananke.social.follow]
+networks = ["instagram"]
+
+[params.ananke.social.instagram]
+profilelink = "https://instagram.com/lasiorenna"
 
